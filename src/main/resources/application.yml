@@ -1,0 +1,5 @@
+app:
+  name: "Mi App"
+logging:
+  level:
+    root: INFO

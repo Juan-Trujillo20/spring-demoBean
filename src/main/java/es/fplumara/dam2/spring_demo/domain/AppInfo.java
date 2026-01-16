@@ -1,10 +1,10 @@
 package es.fplumara.dam2.spring_demo.domain;
 
-public class Appinfo {
+public class AppInfo {
     private final String appName;
     private final String version;
 
-    public Appinfo(String appName,String version){
+    public AppInfo(String appName,String version){
         this.appName=appName;
         this.version=version;
     }

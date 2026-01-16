@@ -1,5 +1,13 @@
+
 app:
   name: "Mi App"
+api:
+  url: "https://example.com"
+  timeout-ms: 2000
 logging:
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
   level:
     root: INFO
+    org.springframework.web: INFO
+    es.fplumara.dam2.springdemo.services: DEBUG

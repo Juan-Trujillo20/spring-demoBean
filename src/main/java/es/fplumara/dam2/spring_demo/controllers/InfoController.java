@@ -1,6 +1,8 @@
 package es.fplumara.dam2.spring_demo.controllers;
 
-import es.fplumara.dam2.spring_demo.domain.Appinfo;
+import es.fplumara.dam2.spring_demo.domain.AppInfo;
+
+
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -8,15 +10,14 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class InfoController {
 
-    private final Appinfo appinfo;
+    private final AppInfo appInfo;
 
-    public InfoController(@Qualifier("devInfo") Appinfo appinfo){
-        this.appinfo=appinfo;
+    public InfoController(AppInfo appInfo) {
+        this.appInfo = appInfo;
     }
 
     @GetMapping("/info")
-    public Appinfo info(){
-        return appinfo;
+    public AppInfo info() {
+        return appInfo;
     }
-
 }
